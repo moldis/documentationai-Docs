@@ -1,0 +1,76 @@
+---
+title: Set up BelkaVPN on Firefox
+description: Add the BelkaVPN extension to Mozilla Firefox, sign in, and connect to a secure server in three steps.
+slug: /guides/firefox-extension-setup
+category: Browser extensions
+platform: Firefox
+tags:
+  - firefox
+  - browser extension
+  - setup
+lastUpdated: 2026-07-15
+---
+
+# Set up BelkaVPN on Firefox
+
+The BelkaVPN add-on brings one-click VPN protection to your Firefox toolbar — no separate app required. This guide covers installing it, signing in, and connecting.
+
+> [!NOTE]
+> **Before you start:** you need a BelkaVPN account. If you don't have one yet, [create an account](https://belkavpn.com/order-page) first.
+
+## Quick summary
+
+1. Add the extension from Firefox Add-ons.
+2. Sign in with your BelkaVPN account.
+3. Choose a location and connect.
+
+## Step 1 — Install the add-on
+
+1. Open Mozilla Firefox and click the **menu** button (three horizontal lines) in the top-right corner.
+2. Select **Add-ons and themes**, then open **Extensions**.
+3. Click **Find more add-ons** and search for **BelkaVPN**.
+4. Open the listing and click **Add to Firefox**.
+5. When Firefox asks for permissions, confirm with **Add**.
+
+![BelkaVPN listing on Firefox Add-ons with the Add to Firefox button](./images/firefox-extension-setup/store-listing.png)
+
+> [!TIP]
+> After installing, the BelkaVPN icon appears at the top-right of the toolbar. Right-click it and choose **Pin to Toolbar** so it's always one click away.
+
+## Step 2 — Sign in
+
+1. Click the BelkaVPN icon in your toolbar to open the extension.
+2. Enter the email and password for your BelkaVPN account.
+3. Select **LOGIN**.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN extension sign-in screen in Firefox](./images/firefox-extension-setup/extension-login.png)
+
+> [!NOTE]
+> Forgot your password? Use the **Forgot your password?** link on the sign-in screen to reset it.
+
+## Step 3 — Connect
+
+Open the location dropdown below the connect button and pick a country. Free accounts can connect to the **United States** and **Canada**. Premium plans unlock every location.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN server location list in the Firefox extension](./images/firefox-extension-setup/location-picker.png)
+
+Press the connect button. When the extension shows **Connected to VPN**, you're protected. Your active server and IP address (the number that identifies your device online) appear in the status area.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN Firefox extension showing a connected VPN session](./images/firefox-extension-setup/connected.png)
+
+To disconnect, click the connect button again.
+
+## Troubleshooting
+
+- **The extension won't sign in.** Confirm your subscription is active and your credentials are correct. Verify them by signing in at [belkavpn.com](https://belkavpn.com/login-page).
+- **A site still shows your real location.** Some sites detect your location through WebRTC, a browser feature that can leak your real IP. Turn **WebRTC** off in the extension, then reload the page.
+- **You can only pick the US or Canada.** Those are the free locations. Upgrade to a paid plan to unlock all servers.
+
+## Related guides
+
+- [Set up BelkaVPN on Chrome](/guides/chrome-extension-setup)
+- [Set up BelkaVPN on Edge](/guides/edge-extension-setup)
+- [Install BelkaVPN on Windows or Mac](/guides/desktop-openvpn-setup)

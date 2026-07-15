@@ -1,0 +1,92 @@
+---
+title: Manual OpenVPN setup on iOS
+description: Download an OpenVPN config from your BelkaVPN dashboard, import it into OpenVPN Connect, and connect — in three steps.
+slug: /guides/ios-openvpn-manual
+category: Manual setup
+platform: iOS
+tags:
+  - ios
+  - openvpn
+  - manual setup
+lastUpdated: 2026-07-15
+---
+
+# Manual OpenVPN setup on iOS
+
+OpenVPN is a widely used, reliable VPN protocol. This guide sets it up manually on your iPhone or iPad in three steps: install the OpenVPN Connect app, download a config file from your BelkaVPN account, and import it to connect. A config file is a small file that tells the app how to connect.
+
+> [!NOTE]
+> **Before you start:** you need a BelkaVPN account and the **OpenVPN Connect** app from the App Store. If you don't have an account yet, [create one](https://belkavpn.com/order-page) first, then install OpenVPN Connect from the [App Store](https://apps.apple.com/app/openvpn-connect/id590379981).
+
+## Quick summary
+
+1. Install the OpenVPN Connect app and agree to its terms.
+2. Download an OpenVPN config from your BelkaVPN dashboard.
+3. Import the config into OpenVPN Connect and connect.
+
+## Step 1 — Install OpenVPN Connect
+
+1. Open the **App Store** on your device.
+2. Search for **OpenVPN** and install the **OpenVPN Connect** app.
+3. Open the app once it's installed.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![OpenVPN Connect on the iOS App Store](./images/ios-openvpn-manual/app-store.png)
+
+## Step 2 — Agree to the terms
+
+The first time you open OpenVPN Connect, it shows a few setup prompts.
+
+1. Tap **Allow** on the permission prompt.
+2. Tap **AGREE** at the bottom to accept the terms.
+
+You'll then see the OpenVPN main screen. It offers two ways to import a profile: by **file** or by **URL**. This guide uses a file you download from your BelkaVPN account.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![OpenVPN Connect terms and import screen](./images/ios-openvpn-manual/agree-terms.png)
+
+## Step 3 — Download your OpenVPN config
+
+You create the config in your web browser, using your BelkaVPN account. You don't need to do this from inside the app.
+
+1. Open **Safari** and go to [belkavpn.com](https://belkavpn.com/login-page). Log in with your email and password.
+2. Open the **Dashboard Menu**, then tap **Download**.
+3. Scroll down to the **Config Generator**.
+4. Select your **country**.
+5. Tap the **OpenVPN UDP** button. If asked whether to download or view the file, tap **Download**.
+
+> [!NOTE]
+> The legacy dashboard used a **Config Generator** with four buttons (OpenVPN UDP being one of them). On the current site the path is **belkavpn.com → your account → configs** — if you can't find the Config Generator by that name, look for the config or download section of your account dashboard.
+
+The config file downloads and appears in the download indicator in the top-right corner of Safari.
+
+## Step 4 — Import the config and connect
+
+1. Tap the downloaded config file to open it.
+2. Tap the **share** icon (the square with an upward arrow) in the top-right corner.
+3. In the share sheet, tap **OpenVPN** (next to AirDrop and Messages). OpenVPN Connect opens automatically.
+4. Tap **ADD** (the orange text on the left) to add the profile.
+5. Enter your email and password, then turn on the **Save password** and **Connect after import** checkboxes.
+6. Tap **ADD** in the top-right corner. When a notification appears, confirm it.
+
+> [!TIP]
+> With **Connect after import** turned on, the app connects for you as soon as the profile is added — there's nothing else to tap.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![Importing the config and entering credentials in OpenVPN Connect](./images/ios-openvpn-manual/import-profile.png)
+
+When the connection toggle turns green, you're connected.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![OpenVPN Connect showing a connected session](./images/ios-openvpn-manual/connected.png)
+
+## Troubleshooting
+
+- **The import doesn't open OpenVPN Connect.** Make sure the app is installed, then tap the config's **share** icon again and choose **OpenVPN** from the share sheet.
+- **It won't connect after import.** Confirm you entered the correct email and password, and that **Connect after import** was checked. You can also tap the profile and connect manually.
+- **Can't sign in to the dashboard.** Confirm your subscription is active and your credentials are correct by signing in at [belkavpn.com](https://belkavpn.com/login-page).
+
+## Related guides
+
+- [Install BelkaVPN on iPhone & iPad](/guides/ios-app-setup)
+- [Manual WireGuard setup on iOS](/guides/ios-wireguard-manual)

@@ -1,0 +1,86 @@
+---
+title: Manual OpenVPN setup on Android
+description: Install the OpenVPN Connect app on Android, import a BelkaVPN profile, and connect with your account credentials.
+slug: /guides/android-openvpn-manual
+category: Manual setup
+platform: Android
+tags:
+  - android
+  - openvpn
+  - manual setup
+lastUpdated: 2026-07-15
+---
+
+# Manual OpenVPN setup on Android
+
+Prefer OpenVPN? BelkaVPN works with the standard OpenVPN app on Android. In this guide you'll install the app, export a BelkaVPN profile (a small file that holds your connection settings), import it, and connect. It only takes a few minutes.
+
+> [!NOTE]
+> **Before you start:** you need an active BelkaVPN account. If you don't have one yet, [create an account](https://belkavpn.com/order-page) first.
+
+## Quick summary
+
+1. Install the OpenVPN app from Google Play.
+2. Export an OpenVPN profile from your BelkaVPN account.
+3. Import the profile into the OpenVPN app.
+4. Enter your credentials and connect.
+
+## Step 1 — Install the OpenVPN app
+
+1. Open the Google Play Store on your Android device.
+2. Search for **OpenVPN**.
+3. Open the official OpenVPN Connect app.
+4. Tap **Install**.
+5. Return to your home screen to confirm the app installed.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![The OpenVPN Connect app on the Google Play Store](./images/android-openvpn-manual/play-store.png)
+
+## Step 2 — Export your BelkaVPN profile
+
+1. Go to [belkavpn.com](https://belkavpn.com) and sign in to your account.
+2. Open your account's **configs** section and select your country.
+3. Choose to export the OpenVPN profile as a **file** (not as a URL).
+4. Download the file to your device. Tap **Allow** if a permission prompt appears.
+
+> [!TIP]
+> Export the profile as a **file**, not a URL. The file is what the OpenVPN app imports in the next step.
+
+> [!NOTE]
+> The exact dashboard path may differ on the current site. Sign in at [belkavpn.com](https://belkavpn.com), open **your account → configs**, and look for the OpenVPN export option. If you can't find it, contact BelkaVPN support.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![BelkaVPN config generator exporting an OpenVPN profile as a file](./images/android-openvpn-manual/export-profile.png)
+
+## Step 3 — Import the profile into OpenVPN
+
+1. Open the OpenVPN app. If a disclaimer appears, read it and tap **Agree**.
+2. Select the profile file you just downloaded.
+3. Tap the **Import** button to load the profile.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![OpenVPN app importing the downloaded BelkaVPN profile](./images/android-openvpn-manual/import-profile.png)
+
+## Step 4 — Enter your credentials and connect
+
+1. Once the profile is imported, enter your BelkaVPN **username** and **password**.
+2. Tick **Save password** so it fills in automatically next time.
+3. Tick **Connect after import** to connect right away.
+4. When Android asks permission to set up a VPN connection, tap **OK** to allow it.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![OpenVPN app with credentials entered and a connected session](./images/android-openvpn-manual/connected.png)
+
+When you see the green connected status, you're protected by BelkaVPN over OpenVPN.
+
+## Troubleshooting
+
+- **The profile fails to import.** Confirm you exported an OpenVPN profile (not WireGuard or L2TP). Re-export it from your BelkaVPN account and import the file again.
+- **Authentication fails.** Double-check your BelkaVPN username and password, and make sure your subscription is active. Verify your credentials by signing in at [belkavpn.com](https://belkavpn.com/login-page).
+- **You can't find the export option.** Sign in at [belkavpn.com](https://belkavpn.com) and open your account's configs section, or contact BelkaVPN support for the current path.
+
+## Related guides
+
+- [Install BelkaVPN on Android](/guides/android-app-setup)
+- [Install WireGuard on Android](/guides/android-wireguard-manual)
+- [Connect via L2TP/IPSec on Android](/guides/android-l2tp-ipsec-setup)

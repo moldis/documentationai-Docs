@@ -1,0 +1,83 @@
+---
+title: Install WireGuard on Android
+description: Import a BelkaVPN WireGuard config into the official WireGuard app on Android and connect in a few steps.
+slug: /guides/android-wireguard-manual
+category: Manual setup
+platform: Android
+tags:
+  - android
+  - wireguard
+  - manual setup
+lastUpdated: 2026-07-15
+---
+
+# Install WireGuard on Android
+
+WireGuard is a fast, modern VPN protocol, and BelkaVPN supports it out of the box. In this guide you'll install the official WireGuard app, generate a BelkaVPN config file (the small file that holds your connection settings), and import it to connect. It only takes a few minutes.
+
+> [!NOTE]
+> **Before you start:** you need an active BelkaVPN account. If you don't have one yet, [create an account](https://belkavpn.com/order-page) first.
+
+## Quick summary
+
+1. Install the official WireGuard app from Google Play.
+2. Generate a WireGuard config in your BelkaVPN account.
+3. Import the downloaded config file into WireGuard.
+4. Switch the tunnel on.
+
+## Step 1 — Install the WireGuard app
+
+1. Open the Google Play Store on your Android device.
+2. Search for **WireGuard**.
+3. Open the official app by WireGuard Development Team.
+4. Tap **Install**.
+5. Open the app once it finishes installing.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![The official WireGuard app on the Google Play Store](./images/android-wireguard-manual/play-store.png)
+
+## Step 2 — Generate your WireGuard config
+
+1. Go to [belkavpn.com](https://belkavpn.com) and sign in to your account.
+2. Open your account's **configs** section.
+3. Select the country you want to connect to.
+4. Tap the **WireGuard** button. The config file downloads to your device right away.
+
+> [!NOTE]
+> The exact dashboard path may differ on the current site. Sign in at [belkavpn.com](https://belkavpn.com), open **your account → configs**, and look for the config generator. If you can't find it, contact BelkaVPN support.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![BelkaVPN config generator with the WireGuard download button](./images/android-wireguard-manual/config-generator.png)
+
+## Step 3 — Import the config into WireGuard
+
+1. Return to the WireGuard app.
+2. Tap the blue **+** button to add a tunnel (a "tunnel" is a saved VPN connection).
+3. Choose **Import from file or archive**.
+4. Select the config file you just downloaded.
+
+Once imported, the tunnel appears in your list. You can tap it to review the details, but that step is optional.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![WireGuard add-tunnel menu with Import from file or archive selected](./images/android-wireguard-manual/import-tunnel.png)
+
+## Step 4 — Turn on the VPN
+
+Tap the switch next to the tunnel to connect. The first time, Android asks permission to set up a VPN connection. This is normal, so tap to allow it.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 app UI */}
+![WireGuard tunnel toggled on and connected](./images/android-wireguard-manual/connected.png)
+
+That's it — you're connected to BelkaVPN over WireGuard.
+
+## Troubleshooting
+
+- **The config file won't import.** Make sure you downloaded a WireGuard config (not OpenVPN or L2TP). Re-generate it from your BelkaVPN account and try importing again.
+- **The tunnel switches off immediately.** Confirm your subscription is active, and check that another VPN or tunnel isn't already running on the device.
+- **You can't find the config generator.** Sign in at [belkavpn.com](https://belkavpn.com) and open your account's configs section, or contact BelkaVPN support for the current path.
+
+## Related guides
+
+- [Install BelkaVPN on Android](/guides/android-app-setup)
+- [Manual OpenVPN setup on Android](/guides/android-openvpn-manual)
+- [Connect via L2TP/IPSec on Android](/guides/android-l2tp-ipsec-setup)

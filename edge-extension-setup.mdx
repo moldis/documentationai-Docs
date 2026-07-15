@@ -1,0 +1,76 @@
+---
+title: Set up BelkaVPN on Edge
+description: Add the BelkaVPN extension to Microsoft Edge, sign in, and connect to a secure server in three steps.
+slug: /guides/edge-extension-setup
+category: Browser extensions
+platform: Edge
+tags:
+  - edge
+  - browser extension
+  - setup
+lastUpdated: 2026-07-15
+---
+
+# Set up BelkaVPN on Edge
+
+The BelkaVPN extension brings one-click VPN protection to your Microsoft Edge toolbar — no separate app required. This guide covers installing it, signing in, and connecting.
+
+> [!NOTE]
+> **Before you start:** you need a BelkaVPN account. If you don't have one yet, [create an account](https://belkavpn.com/order-page) first.
+
+## Quick summary
+
+1. Add the extension from the Microsoft Edge Add-ons store.
+2. Sign in with your BelkaVPN account.
+3. Choose a location and connect.
+
+## Step 1 — Install the extension
+
+1. Open Microsoft Edge and click the **menu** button (three dots) in the top-right corner.
+2. Select **Extensions**, then click **Get extensions from Microsoft Edge Add-ons**.
+3. Search for **BelkaVPN** and open the listing.
+4. Click **Get**.
+5. When Edge asks for permissions, confirm with **Add extension**.
+
+![BelkaVPN listing on the Microsoft Edge Add-ons store with the Get button](./images/edge-extension-setup/store-listing.png)
+
+> [!TIP]
+> After installing, click the puzzle-piece icon in the top-right of Edge and pin BelkaVPN so it's always one click away.
+
+## Step 2 — Sign in
+
+1. Click the BelkaVPN icon in your toolbar to open the extension.
+2. Enter the email and password for your BelkaVPN account.
+3. Select **LOGIN**.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN extension sign-in screen in Edge](./images/edge-extension-setup/extension-login.png)
+
+> [!NOTE]
+> Forgot your password? Use the **Forgot your password?** link on the sign-in screen to reset it.
+
+## Step 3 — Connect
+
+Open the **Choose Location** dropdown and pick a country. Free accounts can connect to the **United States** and **Canada**. Premium plans unlock every location.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN server location list in the Edge extension](./images/edge-extension-setup/location-picker.png)
+
+Press the connect button. When the extension shows **Connected to VPN**, you're protected. Your active server and IP address (the number that identifies your device online) appear in the status area.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN Edge extension showing a connected VPN session](./images/edge-extension-setup/connected.png)
+
+To disconnect, click the connect button again.
+
+## Troubleshooting
+
+- **The extension won't sign in.** Confirm your subscription is active and your credentials are correct. Verify them by signing in at [belkavpn.com](https://belkavpn.com/login-page).
+- **A site still shows your real location.** Some sites detect your location through WebRTC, a browser feature that can leak your real IP. Turn **WebRTC** off in the extension, then reload the page.
+- **You can only pick the US or Canada.** Those are the free locations. Upgrade to a paid plan to unlock all servers.
+
+## Related guides
+
+- [Set up BelkaVPN on Chrome](/guides/chrome-extension-setup)
+- [Set up BelkaVPN on Firefox](/guides/firefox-extension-setup)
+- [Install BelkaVPN on Windows or Mac](/guides/desktop-openvpn-setup)

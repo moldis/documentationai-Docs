@@ -1,0 +1,81 @@
+---
+title: Set up BelkaVPN on Chrome
+description: Install the BelkaVPN Chrome extension, sign in, and connect to a secure server in three steps.
+slug: /guides/chrome-extension-setup
+category: Browser extensions
+platform: Chrome
+tags:
+  - chrome
+  - browser extension
+  - setup
+lastUpdated: 2026-07-14
+---
+
+# Set up BelkaVPN on Chrome
+
+The BelkaVPN Chrome extension adds one-click VPN protection right to your browser toolbar — no separate app required. This guide walks you through installing it, signing in, and connecting.
+
+> [!NOTE]
+> **Before you start:** you need a BelkaVPN account. If you don't have one yet, [create an account](https://belkavpn.com/order-page) first.
+
+## Quick summary
+
+1. Install the extension from the Chrome Web Store.
+2. Sign in with your BelkaVPN account.
+3. Click **START** to connect.
+
+## Step 1 — Install the extension
+
+1. Open Google Chrome and go to the [Chrome Web Store](https://chromewebstore.google.com/).
+2. Search for **BelkaVPN**.
+3. Open the **“BelkaVPN is VPN, Proxy to Unblock any sites”** listing.
+4. Click **Add to Chrome**.
+5. When Chrome asks, confirm with **Add extension**.
+
+![BelkaVPN listing on the Chrome Web Store with the Add to Chrome button](./images/chrome-extension-setup/store-listing.png)
+
+> [!TIP]
+> After installing, click the puzzle-piece icon in the top-right of Chrome and pin BelkaVPN so it's always one click away.
+
+## Step 2 — Sign in
+
+1. Click the BelkaVPN icon in your toolbar to open the extension.
+2. Enter the email and password for your BelkaVPN account.
+3. Select **LOGIN**.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN extension sign-in screen](./images/chrome-extension-setup/extension-login.png)
+
+> [!NOTE]
+> Forgot your password? Use the **Forgot your password?** link on the sign-in screen to reset it.
+
+## Step 3 — Connect
+
+Once you're signed in, press the **START** button. By default, BelkaVPN uses **Auto Location**, which picks the fastest available server for you.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN extension ready to connect, with the START button and Auto Location selected](./images/chrome-extension-setup/connect-start.png)
+
+To choose a specific country instead, open the location dropdown and pick a server. Free accounts can connect to the **United States** and **Canada**. Premium plans unlock every location.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN server location list](./images/chrome-extension-setup/location-picker.png)
+
+When the power icon turns green and shows **Connected to VPN**, you're protected. Your active server and IP address (the number that identifies your device online) appear in the location bar.
+
+{/* TODO: reshoot on current app — screenshot shows the legacy v18 extension UI */}
+![BelkaVPN extension showing a connected VPN session](./images/chrome-extension-setup/connected.png)
+
+To disconnect, click the green power button again.
+
+## Troubleshooting
+
+- **The extension won't sign in.** Confirm your subscription is active and that your email and password are correct. Try signing in at [belkavpn.com](https://belkavpn.com/login-page) to verify your credentials.
+- **A site still shows your real location.** Some sites detect your location through WebRTC, a browser feature that can leak your real IP. Turn **WebRTC** off in the extension, then reload the page.
+- **You can only pick the US or Canada.** Those are the free locations. Upgrade to a paid plan to unlock all servers.
+
+## Related guides
+
+- [Set up BelkaVPN on Firefox](/guides/firefox-extension-setup)
+- [Set up BelkaVPN on Edge](/guides/edge-extension-setup)
+- [Install BelkaVPN on Windows or Mac](/guides/desktop-openvpn-setup)
