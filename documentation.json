@@ -1,0 +1,88 @@
+{
+  "name": "BelkaVPN Help Center",
+  "initialRoute": "chrome-extension-setup",
+  "template": "classic",
+  "logo-light": "https://belkavpn.com/assets/logo-belkavpn.png",
+  "logo-dark": "https://belkavpn.com/assets/logo-belkavpn.png",
+  "colors": {
+    "light": {
+      "brand": "#c6292c",
+      "heading": "#16191c",
+      "text": "#3b3846"
+    },
+    "dark": {
+      "brand": "#ff6b6e",
+      "heading": "#f2f2f2",
+      "text": "#c1c1c1"
+    }
+  },
+  "navbar": {
+    "actions": {
+      "primary": {
+        "title": "Get BelkaVPN",
+        "link": "https://belkavpn.com/order-page"
+      },
+      "links": [
+        {
+          "title": "Sign in",
+          "link": "https://belkavpn.com/login-page"
+        },
+        {
+          "title": "belkavpn.com",
+          "link": "https://belkavpn.com"
+        }
+      ]
+    }
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Browser extensions",
+        "icon": "puzzle",
+        "pages": [
+          { "title": "Set up BelkaVPN on Chrome", "path": "chrome-extension-setup" },
+          { "title": "Set up BelkaVPN on Firefox", "path": "firefox-extension-setup" },
+          { "title": "Set up BelkaVPN on Edge", "path": "edge-extension-setup" }
+        ]
+      },
+      {
+        "group": "Mobile",
+        "icon": "smartphone",
+        "pages": [
+          { "title": "Install BelkaVPN on iPhone & iPad", "path": "ios-app-setup" },
+          { "title": "Install BelkaVPN on Android", "path": "android-app-setup" }
+        ]
+      },
+      {
+        "group": "Manual setup",
+        "icon": "wrench",
+        "pages": [
+          { "title": "Manual WireGuard setup on iOS", "path": "ios-wireguard-manual" },
+          { "title": "Manual OpenVPN setup on iOS", "path": "ios-openvpn-manual" },
+          { "title": "Install WireGuard on Android", "path": "android-wireguard-manual" },
+          { "title": "Manual OpenVPN setup on Android", "path": "android-openvpn-manual" }
+        ]
+      },
+      {
+        "group": "Desktop",
+        "icon": "monitor",
+        "pages": [
+          { "title": "Install the BelkaVPN OpenVPN app (PC/Mac)", "path": "desktop-openvpn-setup" },
+          { "title": "Install the BelkaVPN WireGuard app (PC/Mac)", "path": "desktop-wireguard-setup" }
+        ]
+      },
+      {
+        "group": "Account",
+        "icon": "user",
+        "pages": [
+          { "title": "Change your account details", "path": "change-account-details" }
+        ]
+      }
+    ]
+  },
+  "seo": {
+    "robots:index": true,
+    "robots:follow": true,
+    "sitemap:enabled": true
+  }
+}
