@@ -75,7 +75,8 @@
         "group": "Account",
         "icon": "user",
         "pages": [
-          { "title": "Change your account details", "path": "change-account-details" }
+          { "title": "Change your account details", "path": "change-account-details" },
+          { "title": "Reset a forgotten password", "path": "forgot-password" }
         ]
       }
     ]
