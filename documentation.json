@@ -54,6 +54,14 @@
         ]
       },
       {
+        "group": "TV",
+        "icon": "tv",
+        "pages": [
+          { "title": "Install BelkaVPN on Apple TV", "path": "apple-tv-setup" },
+          { "title": "Install BelkaVPN on Android TV", "path": "android-tv-setup" }
+        ]
+      },
+      {
         "group": "Manual setup",
         "icon": "wrench",
         "pages": [
